@@ -21,6 +21,8 @@ import time
 import traceback
 import hashlib
 
+import utils.transport
+import utils.session
 script_version = 'v1.7.2 (2016-11-08)'
 default_repo_url = 'https://github.com/lz4/lz4.git'
 working_dir_name = 'speedTest'
